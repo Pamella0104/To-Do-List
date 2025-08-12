@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="shortcut icon" href="checklist.png" type="image/x-icon">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Minha To-Do List</h1>
+       <nav><a href="about.html">Sobre</a> </nav>
+    </header>
+    <main>
+       <input type="text" id="novaTarefa" placeholder="Digite sua tarefa">
+       <div class="botoes">
+       <button onclick="adicionarTarefa()">Adicionar</button>
+       <button onclick="apagarTarefas()">Apagar Tudo</button>
+       </div>
+       <ul id="listaTarefas"></ul>
+
+        <ul>
+            <li>Organizar documentos</li>
+            <li>Estudar para a prova </li>
+            <li>Fazer exercícios</li>
+            <li>Ler um livro </li>
+        </ul>
+    </main>
+     <footer >
+        <p> ✔ Tudo sob controle. Um dia de cada vez.</p>
+     </footer>
+</body>
+</html>
